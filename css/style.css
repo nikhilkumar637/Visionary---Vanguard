@@ -1,0 +1,192 @@
+body {
+    margin: 0;
+    font-family: monospace;
+    background: black;
+    color: #00ffcc;
+    text-align: center;
+}
+
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.overlay {
+    margin-top: 10%;
+}
+
+.glow {
+    font-size: 40px;
+    text-shadow: 0 0 20px #00ffcc;
+}
+
+.skull {
+    font-size: 100px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+.buttons a {
+    display: inline-block;
+    margin: 20px;
+    padding: 10px 20px;
+    border: 1px solid #00ffcc;
+    color: #00ffcc;
+    text-decoration: none;
+}
+
+.buttons a:hover {
+    background: #00ffcc;
+    color: black;
+}
+
+.page {
+    background: #0a0a0a;
+    padding: 50px;
+}
+
+.analyzer-box {
+    width: 400px;
+    margin: auto;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+}
+
+.strength-meter {
+    width: 100%;
+    height: 10px;
+    background: grey;
+    margin-top: 10px;
+}
+
+#strength-bar {
+    height: 100%;
+    width: 0%;
+}
+
+.home-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 10px;
+    border: 1px solid #00ffcc;
+}
+#terminal {
+    color: #00ffcc;
+    font-size: 18px;
+    padding: 100px;
+    text-align: left;
+}
+
+.hidden {
+    display: none;
+}
+
+.toggle {
+    margin-top: 10px;
+}
+
+.subtitle {
+    color: #00ffccaa;
+    margin-bottom: 40px;
+    font-size: 16px;
+}
+
+.team-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.team-card {
+    background: rgba(0, 255, 204, 0.05);
+    border: 1px solid #00ffcc;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    box-shadow: 0 0 10px #00ffcc22;
+    animation: fadeIn 1s ease forwards;
+}
+
+.team-card h2 {
+    margin-top: 0;
+    color: #00ffcc;
+}
+
+.team-card span {
+    color: #ffffff;
+}
+
+.team-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 0 25px #00ffcc;
+    background: rgba(0, 255, 204, 0.1);
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.edu-container {
+    max-width: 800px;
+    margin: auto;
+    text-align: left;
+}
+
+.edu-card {
+    margin-bottom: 20px;
+    border: 1px solid #00ffcc;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 10px #00ffcc22;
+    transition: 0.3s;
+}
+
+.edu-card:hover {
+    box-shadow: 0 0 20px #00ffcc;
+}
+
+.edu-header {
+    padding: 15px;
+    background: rgba(0,255,204,0.08);
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.edu-header:hover {
+    background: rgba(0,255,204,0.15);
+}
+
+.edu-content {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 15px;
+    background: rgba(0,0,0,0.5);
+    transition: max-height 0.4s ease, padding 0.3s ease;
+}
+
+.edu-content.active {
+    max-height: 500px;
+    padding: 15px;
+}
+
+.edu-content ul {
+    padding-left: 20px;
+}
+
+.edu-content li {
+    margin-bottom: 8px;
+}

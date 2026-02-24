@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Analyzer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+
+<h1>Password Analyzer</h1>
+
+<div class="analyzer-box">
+
+    <input type="password" id="password" placeholder="Enter your password">
+    
+    <div class="toggle">
+        <input type="checkbox" id="showPassword">
+        <label for="showPassword">Show Password</label>
+    </div>
+    
+    <div class="strength-meter">
+        <div id="strength-bar"></div>
+    </div>
+
+    <p id="strength-text"></p>
+    <ul id="suggestions"></ul>
+    <p id="brute-force"></p>
+</div>
+
+<a href="index.html" class="home-btn">Home</a>
+
+<script src="js/analyzer.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Security Education</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+
+<h1 class="glow">Cybersecurity Awareness Module</h1>
+<p class="subtitle">Learn. Secure. Defend.</p>
+
+<div class="edu-container">
+
+    <div class="edu-card">
+        <div class="edu-header" onclick="toggleSection(this)">
+            🔐 What Makes a Strong Password?
+        </div>
+        <div class="edu-content">
+            <ul>
+                <li>Minimum 12–16 characters</li>
+                <li>Uppercase + lowercase letters</li>
+                <li>Numbers included</li>
+                <li>Special characters (!@#$%^&*)</li>
+                <li>Avoid common words & patterns</li>
+                <li>Use unpredictable passphrases</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="edu-card">
+        <div class="edu-header" onclick="toggleSection(this)">
+            ⚔ What is a Brute Force Attack?
+        </div>
+        <div class="edu-content">
+            <p>
+                A brute-force attack systematically tries every possible combination 
+                until the correct password is found.
+            </p>
+            <p>
+                Weak passwords can be cracked in seconds using automated tools.
+                Strong passwords increase cracking time from seconds to years.
+            </p>
+        </div>
+    </div>
+
+    <div class="edu-card">
+        <div class="edu-header" onclick="toggleSection(this)">
+            🛡 Best Security Practices
+        </div>
+        <div class="edu-content">
+            <ul>
+                <li>Use unique passwords for every site</li>
+                <li>Enable Multi-Factor Authentication (MFA)</li>
+                <li>Use password managers</li>
+                <li>Never share credentials</li>
+                <li>Regularly update critical passwords</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<a href="index.html" class="home-btn">⬅ Return to Base</a>
+
+<script>
+function toggleSection(element){
+    const content = element.nextElementSibling;
+    content.classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
